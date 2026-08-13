@@ -8,6 +8,6 @@ y = np.array([[2], [6], [9], [12]])
 model =  sequential([Dense(1, input_shape=(1, ))])
 model.compile(optimizer='sgd', loss='mean_squared_error')
 
-model.fit(x,y, epochs=10, verbose=0)
+model.fit(x,y, epochs=5, verbose=0)
 
 print(model.predict(np.array([[8]])))
