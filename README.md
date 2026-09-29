@@ -15,7 +15,7 @@ The model is trained using a small dataset:
 ```text
 Input (X) → Output (Y)
 
-1 → 2
+1 → 3
 2 → 6
 3 → 9
 4 → 12
