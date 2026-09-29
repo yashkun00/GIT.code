@@ -69,7 +69,7 @@ pip install numpy tensorflow
 The training data is created using NumPy:
 
 ```python
-x = np.array([[1], [2], [3], [4]])
+x = np.array([[1], [2], [3], [5]])
 y = np.array([[2], [6], [9], [12]])
 ```
 
